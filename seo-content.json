@@ -1,0 +1,69 @@
+{
+  "origin": "https://churchesnearme.pages.dev",
+  "siteName": "Churches Near Me",
+  "slug": "church-visit-and-service-information-guide",
+  "categoryLabel": "church",
+  "kicker": "Church visit planning",
+  "title": "Finding a Church Near You: Service Times, Visitor Information and Accessibility",
+  "description": "Plan a church visit with checks for service schedules, denomination, visitor arrangements, accessibility, parking and special event notices.",
+  "intro": "A church listing helps identify a place of worship, but service times, language, denomination and visitor arrangements are specific to each congregation. Confirm the current schedule and any event or entry notice through the church's own official contact before travelling.",
+  "guideCardTitle": "Church visit guide: services, visitors and access",
+  "guideCardDescription": "Check the congregation's schedule and visitor arrangements before attending a service.",
+  "sections": [
+    {
+      "heading": "Confirm the congregation and service schedule",
+      "body": "Churches may hold services in different languages, rites or traditions and may have separate schedules for weekdays, Sundays and special seasons. Ask which service is open to visitors and whether a special event changes the usual time. A map listing may not be maintained by the congregation.",
+      "points": [
+        "Confirm the church name and denomination or tradition.",
+        "Check service time and language with the official church contact.",
+        "Ask whether visitors need to register for a special event.",
+        "Confirm whether there are separate entrances or service locations."
+      ]
+    },
+    {
+      "heading": "Plan transport, access and visitor conduct",
+      "body": "Check the entrance, public transport, parking and accessible route. Some churches have restricted areas, photography rules or event-specific visitor instructions. Follow posted guidance and respect worshippers during services. If attending with children or older visitors, confirm seating and access arrangements.",
+      "points": [
+        "Check the correct entrance and parking arrangements.",
+        "Ask about wheelchair access and seating if needed.",
+        "Follow photography and visitor instructions.",
+        "Arrive early for large services or special events."
+      ]
+    },
+    {
+      "heading": "Verify festivals, weddings and community events",
+      "body": "Christmas, Easter, local feasts, weddings, funerals and community programmes can change entry arrangements and traffic around a church. Check official announcements or contact the parish office before making a special trip. Use only the church's official channel for event registration or donations.",
+      "points": [
+        "Check notices for special services and temporary closures.",
+        "Confirm whether a wedding or private event affects visitor access.",
+        "Use official parish channels for event details.",
+        "Do not assume a public map listing verifies a service or event."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How can I confirm church service times?",
+      "a": "Check the congregation's official website, notice or verified contact. Service schedules can change for festivals, seasons and special events."
+    },
+    {
+      "q": "Do churches have services in different languages?",
+      "a": "Some congregations offer multiple language services, while others use one primary language or tradition. Confirm the schedule with the specific church."
+    },
+    {
+      "q": "Can visitors attend a church service?",
+      "a": "Many churches welcome visitors, but event or security arrangements may differ. Contact the congregation if you need specific visitor information."
+    },
+    {
+      "q": "Are photography and donations allowed everywhere?",
+      "a": "Rules differ by congregation and event. Follow posted instructions and use only official channels for donations or registration."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Ministry of Culture, Government of India",
+      "url": "https://indiaculture.gov.in/",
+      "note": "General cultural heritage information; confirm worship and visitor arrangements with the congregation."
+    }
+  ]
+}
