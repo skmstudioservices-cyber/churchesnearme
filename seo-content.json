@@ -65,5 +65,66 @@
       "url": "https://indiaculture.gov.in/",
       "note": "General cultural heritage information; confirm worship and visitor arrangements with the congregation."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "church-visit-service-times-and-visitor-etiquette",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "church",
+      "title": "Planning a Church Visit: Service Times, Accessibility and Visitor Etiquette",
+      "description": "A respectful checklist for confirming church service schedules, visitor access, accessibility and local contact details before a visit.",
+      "intro": "A church map pin can help you find a building, but it cannot confirm today's service, visitor arrangements or access to a particular area. Congregations set their own schedules and may change them for festivals, weddings, community events or maintenance.",
+      "sections": [
+        {
+          "heading": "Confirm the congregation and service schedule",
+          "body": "Check that the church name and address match the congregation you intend to visit. Service times, language, special observances and visitor arrangements vary by church and date. Use the congregation's official website, noticeboard or published contact details to confirm current information before travelling.",
+          "points": [
+            "Verify the church's full name and street address.",
+            "Confirm service time, language and any visitor instructions directly.",
+            "Check for schedule changes on holidays or special event days."
+          ]
+        },
+        {
+          "heading": "Plan arrival and accessibility",
+          "body": "Historic and community buildings can have different entrances, steps, ramps, parking arrangements and public transport connections. A map listing does not guarantee step-free access or that a side entrance is open. Contact the church in advance when you need mobility support or a specific facility.",
+          "points": [
+            "Check the most suitable entrance and nearby transport options.",
+            "Ask about ramps, seating or other accessibility needs before arrival.",
+            "Leave room for services or events that affect parking and access."
+          ]
+        },
+        {
+          "heading": "Visit respectfully and protect privacy",
+          "body": "Follow local instructions about seating, photography, dress expectations and restricted areas. Be considerate when a service or private ceremony is underway. Ask before photographing people or sensitive spaces, and direct questions about community activities to the church's published contact rather than assuming the map listing is an official channel.",
+          "points": [
+            "Follow signage and the guidance of church volunteers.",
+            "Ask permission before taking photographs of people or ceremonies.",
+            "Respect private areas and ongoing worship or community activities."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can a map confirm church service times today?",
+          "a": "No. Service times can change by congregation and date. Confirm the current schedule through the church's official contact or notice."
+        },
+        {
+          "q": "Are church buildings always open to visitors?",
+          "a": "Not necessarily. Access may be limited outside service hours or during private events. Contact the congregation before travelling."
+        },
+        {
+          "q": "How can I check accessibility before a church visit?",
+          "a": "Ask the church directly about the entrance, steps, ramps, seating and any assistance available. A map pin alone cannot confirm these details."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ministry of Culture, Government of India",
+          "url": "https://indiaculture.gov.in/",
+          "note": "General cultural heritage information; confirm worship and visitor arrangements with the congregation."
+        }
+      ]
+    }
   ]
 }
